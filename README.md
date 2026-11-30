@@ -1,4 +1,3 @@
-# Challenge for Associate Developer
 # The Invoice That Almost Got Paid: InvoTrust
 
 ## The problem, in my words
@@ -137,4 +136,6 @@ Groq Vision is used in the application to extract information from invoice PDFs.
 - Allow clerks to open the matching invoice from a duplicate warning.
 - Test with more invoice formats.
 
-## Demo: https://drive.google.com/file/d/1lK4phDxPZXzZkIChYxtqsyrhy-gmrhbB/view?usp=sharing
+## Demo
+
+https://drive.google.com/file/d/1lK4phDxPZXzZkIChYxtqsyrhy-gmrhbB/view?usp=sharing
