@@ -337,6 +337,14 @@ app.post('/api/invoices/:id/extract', async (request, response) => {
   }
 });
 
+const distDirectory = path.join(__dirname, '..', 'dist');
+
+// In production, Express serves the Vite build after all API routes are registered.
+app.use(express.static(distDirectory));
+app.get('/{*splat}', (request, response) => {
+  response.sendFile(path.join(distDirectory, 'index.html'));
+});
+
 app.use((error, request, response, next) => {
   if (error instanceof multer.MulterError && error.code === 'LIMIT_FILE_SIZE') {
     response.status(400).json({
