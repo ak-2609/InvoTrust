@@ -122,7 +122,7 @@ For detailed test cases and results, see [VERIFICATION_LOG.md](VERIFICATION_LOG.
 
 ## How I used AI tools
 
-I used AI tools as a learning and development aid throughout this project. They helped me understand the requirements, plan the implementation, write and improve code, and troubleshoot errors.
+I used AI tools such as ChatGPT, Claude for learning and development aid throughout this project. They helped me understand the requirements, plan the implementation, write and improve code, and troubleshoot errors.
 
 I reviewed the code, made the necessary changes, and tested the application myself to check that it worked as expected.
 
